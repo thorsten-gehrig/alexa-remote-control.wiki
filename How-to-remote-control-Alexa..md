@@ -1,5 +1,3 @@
-How to remote control Alexa.
-
 With this tutorial I want to guide you how to control your Alexa (Amazon Echo or Amazon DOT) via command line (cURL tool).
 
 To remote control your Alexa you need to extract some authentication credentials from a Browser session.
